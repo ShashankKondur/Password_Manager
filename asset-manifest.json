@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Password_Manager/static/css/main.3e2545ae.chunk.css",
+    "main.js": "/Password_Manager/static/js/main.ba486871.chunk.js",
+    "main.js.map": "/Password_Manager/static/js/main.ba486871.chunk.js.map",
+    "runtime-main.js": "/Password_Manager/static/js/runtime-main.f543dc00.js",
+    "runtime-main.js.map": "/Password_Manager/static/js/runtime-main.f543dc00.js.map",
+    "static/js/2.a9e2fc62.chunk.js": "/Password_Manager/static/js/2.a9e2fc62.chunk.js",
+    "static/js/2.a9e2fc62.chunk.js.map": "/Password_Manager/static/js/2.a9e2fc62.chunk.js.map",
+    "index.html": "/Password_Manager/index.html",
+    "static/css/main.3e2545ae.chunk.css.map": "/Password_Manager/static/css/main.3e2545ae.chunk.css.map",
+    "static/js/2.a9e2fc62.chunk.js.LICENSE.txt": "/Password_Manager/static/js/2.a9e2fc62.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.f543dc00.js",
+    "static/js/2.a9e2fc62.chunk.js",
+    "static/css/main.3e2545ae.chunk.css",
+    "static/js/main.ba486871.chunk.js"
+  ]
+}
